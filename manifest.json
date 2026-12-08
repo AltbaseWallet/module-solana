@@ -4,7 +4,7 @@
   "id": "solana",
   "name": "Solana",
   "ticker": "SOL",
-  "version": "0.1.5",
+  "version": "0.1.8",
   "kind": "account",
   "networkId": "solana-mainnet",
   "decimals": 9,
