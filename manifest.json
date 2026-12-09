@@ -24,7 +24,9 @@
     "entry": "load.cjs",
     "binaryPlatforms": {
       "linux-x64": "altbase_solana.so",
-      "win32-x64": "altbase_solana.dll"
+      "win32-x64": "altbase_solana.dll",
+      "darwin-x64": "altbase_solana.dylib",
+      "darwin-arm64": "altbase_solana.dylib"
     }
   },
   "icon": "icon.png"
